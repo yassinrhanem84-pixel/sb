@@ -1,0 +1,8 @@
+{
+  "name": "LuxeEstate AI",
+  "description": "A premium real estate platform featuring AI-powered property discovery, smart market analysis, and a high-end search experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
